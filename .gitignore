@@ -3,8 +3,8 @@
 /build/contracts
 
 /artifacts
-.env
 
 generated/*
 
 *.secret
+config.bat
